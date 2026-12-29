@@ -14,6 +14,7 @@
  * jangan sambung genset ke instalasi rumah. Uji di ruang
  * berventilasi, gas buang genset beracun.
  *
+ * Video YouTube (Short): https://youtube.com/shorts/vcotTE7FA9E
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  * (link video Short menyusul di header ini sesudah publish)
  */
