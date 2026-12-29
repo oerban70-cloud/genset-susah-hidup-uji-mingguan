@@ -8,7 +8,7 @@ menyala sampai genset diuji manual dan outputnya
 terdeteksi. Tanggal uji terakhir dicatat, tegangan aki
 dipantau terus.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/vcotTE7FA9E
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
