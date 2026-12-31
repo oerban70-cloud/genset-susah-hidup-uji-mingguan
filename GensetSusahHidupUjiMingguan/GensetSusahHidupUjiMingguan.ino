@@ -15,6 +15,7 @@
  * berventilasi, gas buang genset beracun.
  *
  * Video YouTube (Short): https://youtube.com/shorts/vcotTE7FA9E
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=VkVgtVsUQOk
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  * (link video Short menyusul di header ini sesudah publish)
  */
