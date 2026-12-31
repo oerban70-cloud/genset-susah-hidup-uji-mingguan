@@ -9,6 +9,7 @@ terdeteksi. Tanggal uji terakhir dicatat, tegangan aki
 dipantau terus.
 
 Video YouTube (Short): https://youtube.com/shorts/vcotTE7FA9E
+Video tutorial lengkap: https://www.youtube.com/watch?v=VkVgtVsUQOk
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
